@@ -22,4 +22,20 @@ In that scenario, the source is directly above the centre of the circular detect
 which can be easily calculated, yielding as a result: 
 <p align="center"> $\Omega = 2\pi(1-cos(\theta_0))$
 
+Reflecting on the above equation, it could be inferred that the solid angle vanishes as the distance between the source and the plate tends to infinity. That shouldn't come as a surprise. It is the same principle encountered, when treating angular resolution of distant exoplanets. While, as the source approaches the plane, the angle tends to $\frac{\pi}{2}$ which signifies maximum probability. 
 
+**Rectangular Surface** To treat any possible configuration of a rectangular surface, the source is placed at the corner. In this case, it should be assumed that the sourced is contained within a disk. The corresponding solid angle of any possible position of the source, can be defined by rescaling the initial size of the rectangle and adding any supplementary fitting pieces, such that they mesh together at their corners. The integral solid angle is the same as before, with the only difference the expression regarding r. In fact, it can be obtained that:
+
+<p align="center"> $r = d^2+r^2_s+x^2+y^2-2r_s\sqrt{x^2+y^2}cos(\phi_s+arccos(\frac{x}{\sqrt{x^2+y^2}}))$
+
+Thereby, the integral takes the explicit form:
+
+<p align="center"> $\Omega = \huge{\frac{1}{4\pi A_s d^2}\int_0^{R_s}{d}{r_s}r_s\int_0^{2\pi}{d}{\phi_s}\int_0^a{d}x\int_0^b{d}y[1+\frac{r^2_s}{d^2}+\frac{x^2}{d^2}+\frac{y^2}{d^2}-\frac{2r_s\sqrt{x^2+y^2}}{d}cos(\phi _s-arccos(\frac{x}{\sqrt{x^2+y^2}}))]}$
+
+The integral above, has no concrete solution, yet the answer can be approximated using a Taylor Series expansion, for the terms in brackets. The final answer is given by the following long and painful expression:
+
+<p align="center"> $\huge{\Omega = \frac{\omega_1 \omega_2}{4\pi}[1-\frac{3}{4}\psi^2-\frac{1}{2}(\omega^2_1+\omega^2_2)+\frac{1}{8}(5\psi^2+3\omega^4_1+3\omega^2_2)+\frac{5}{4}(\omega^2_1+\omega^2_2)...}$
+
+<p align="center"> $\huge{-\frac{35}{64}\psi^6+\frac{5}{12}\omega^2_1\omega^2_2-\frac{35}{16}\psi^4(\omega^2_1+\omega^2_2)-\frac{7}{32}\psi^2(9\omega^4_1+9\omega^4_2+10\omega^2_1\omega^2_2)-\frac{7}{16}\omega^2_1\omega^2_2(\omega^2_1+\omega^2_2)-\frac{5}{16}(\omega^6_1+\omega^6_2)]}$
+
+with $\huge{\omega_1=\frac{a}{d}, \omega_2=\frac{b}{d}, \psi=\frac{R_s}{d}}$
