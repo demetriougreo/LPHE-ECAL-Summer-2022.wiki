@@ -6,4 +6,20 @@ The perpendicular direction to the surface of the detector is advantageous with 
 
 Definition of Solid-Angles and the Circular example:
 Solid angles are defined to be the number of particles passing through the detection plane, divided by the number of particles released from (for simplicity) an isotropic source of particles. This basic notion can be analytically expressed as:
-$$ x = {-b \pm \sqrt{b^2-4ac} \over 2a} $$
+
+<p align="center"> ${\huge{\frac{\int_{A_s}\int_{A_d}\frac{S}{4\pi r^2}{d}A_s{d}A_d \vec{n}\cdot\vec{r}}{S \cdot A_s}}}$
+
+Reflecting upon the equation, it is easy to release, that the nominator represents the amount of particles through the source surface, through the detection plate, while the denominator is simply the total number of particles under question. Yet there is a more compact form of the equation under question, which is usually referred to as the solid angles integral.
+
+<p align="center"> ${\huge{\Omega =\frac{1}{4\pi A_s}\int_{A_s}{d}A_s\int_{A_d}{d}A_d\frac{cos(\theta)}{r^2}}}$
+
+In the following lines, it would be presented two particular solutions to the problem, as there is no definite solution, as many times, numerical integration schemes are deployed for the evaluation of $\Omega$.
+
+**Point source with a circular detector plate**:
+In that scenario, the source is directly above the centre of the circular detecting plate, with the only variable being the distance between the plane and the source. The solid angles integral form takes the form:
+<p align="center"> ${\huge{\Omega =\frac{1}{4\pi A_s}\int_{A_s}{d}A_s\int_{A_d}{d}A_d\frac{d}{r^3}}}$
+
+which can be easily calculated, yielding as a result: 
+<p align="center"> $\Omega = 2\pi(1-cos(\theta_0))$
+
+
