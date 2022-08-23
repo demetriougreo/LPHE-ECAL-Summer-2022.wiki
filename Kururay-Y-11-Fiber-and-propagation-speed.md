@@ -1,1 +1,3 @@
 In order to carry out the time-calibration algorithm, the propagation speed of the photons within the scintillating fibre has to be measured. The fibre used during assemblance of the ECAL detector is the Kuraray Y-11 fibre. To measure the propagation speed, somebody needs a LED diode, a function's generator, an oscilloscope, an SiPM with its stand, and of course the fibre.
+
+![](https://github.com/demetriougreo/LPHE-ECAL-Summer-2022/blob/main/20220817_104921.jpg)
