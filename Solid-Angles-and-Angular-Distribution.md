@@ -51,3 +51,5 @@ In fact, this method enables, to move along a geodesic of a sphere of radius r a
 
 
 ![](https://github.com/demetriougreo/LPHE-ECAL-Summer-2022/blob/main/SolidAngles.png)
+
+Still, this graph, presents a pre-taste of the expected graph. Possible parameters like, absorption coefficients, several other obstacles, and detector effects, are neglected. The obtained histogram, regarding the angle of incidence verifies the predictions, yet it stills shares similar characteristics with the previous theoretical approximation.
