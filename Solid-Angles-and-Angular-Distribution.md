@@ -50,3 +50,4 @@ This expression has some intrinsic limitations, as it does not allow to accurate
 In fact, this method enables, to move along a geodesic of a sphere of radius r and determine the corresponding solid angle of the system, in the case of rectangular detecting aperture (as it is the case with the LPHE prototype ECAL Detector). The evolution of the solid angle as a function of the azimuthal angle is given below:
 
 
+![](https://github.com/demetriougreo/LPHE-ECAL-Summer-2022/blob/main/SolidAngles.png)
