@@ -39,3 +39,14 @@ The integral above, has no concrete solution, yet the answer can be approximated
 <p align="center"> $\huge{-\frac{35}{64}\psi^6+\frac{5}{12}\omega^2_1\omega^2_2-\frac{35}{16}\psi^4(\omega^2_1+\omega^2_2)-\frac{7}{32}\psi^2(9\omega^4_1+9\omega^4_2+10\omega^2_1\omega^2_2)-\frac{7}{16}\omega^2_1\omega^2_2(\omega^2_1+\omega^2_2)-\frac{5}{16}(\omega^6_1+\omega^6_2)]}$
 
 with $\huge{\omega_1=\frac{a}{d}, \omega_2=\frac{b}{d}, \psi=\frac{R_s}{d}}$
+
+This expression is quite a struggle to implement, nonetheless to derive. Nevertheless, its complexity can be drastically reduced, replacing the non singular source with a singular one, such that now there is an isotropic point source. In this scenario, the solid angle is given by:
+
+<p align="center"> $\Omega= \Huge{\frac{1}{4\pi}arctan(\frac{ab}{d\sqrt{a^2+b^2+d^2}})}$
+
+This expression has some intrinsic limitations, as it does not allow to accurately evaluate all azimuthal spectrum. Therefore, a trench of the detector is extracted, enabling the implementation of a cylindrical transformation, yielding a new form for the forementioned equation:
+<p align="center"> $\Omega= \Huge{\frac{1}{4\pi}arctan(\frac{arccos(\theta)}{sin(\theta)\sqrt{a^2+r^2}})}$. 
+
+In fact, this method enables, to move along a geodesic of a sphere of radius r and determine the corresponding solid angle of the system, in the case of rectangular detecting aperture (as it is the case with the LPHE prototype ECAL Detector). The evolution of the solid angle as a function of the azimuthal angle is given below:
+
+
