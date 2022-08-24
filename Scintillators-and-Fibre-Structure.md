@@ -29,7 +29,18 @@ A good question that could arise is the self-absorption factor. If emitted light
 
 The light output, due to the incidence of a charged particle on a scintillator, is a relatively inefficient process. With regard to organic scintillators, we have at most a 40% conversion. Most of the energy is lost in the form of heat dissipation and lattice vibration, also referred to as quenching. The conversion efficiency, depends both on the type of the particle and its energy. In the case of energy invariance, then the light output is directly proportional to the energy of the particle itself. There are two parameters that characterize the regime of fluorescence. The fundamental quantities under question are the ratios $$\huge{\frac{dL}{dx} = \text{fluorescent energy emitted per unit length} }$$ and $$\huge{\frac{dE}{dx} = \text{the specific energy loss of the charged particle}}$$
 
- Under the assumption that the conversion efficiency is isotropic over the scintillator (in literature, this is referred as absence of damaged molecules that promote quenching). then they are directly proportional quantities: 
+ Under the assumption that the conversion efficiency is isotropic over the scintillator (in literature, this is referred as absence of damaged molecules that promote quenching). Then they are directly proportional quantities:
+
+<p align="center"> $\huge{\frac{dL}{dx}=S\frac{dE}{dx} -> L=SE}$
+
+Where S is a proportionality constant depending on the special configuration of the detector. In fact, this equation is post-deterministic. The parameter S is a variable that is determined based on the amassed data. The general expression, however, accounts for damaged molecules, which diminish the conversion efficiency along the propagation path: 
+
+<p align="center"> $\huge{\frac{dL}{dx}=\frac{S\frac{dE}{dx}}{1+kB\frac{dE}{dX}}}$
+
+which in the case of specific energy much greater than 1 is recasted as: 
+
+<p align="center"> $\huge{\frac{dL}{dx}=\frac{S}{kB}}$
+ 
 
 
  
