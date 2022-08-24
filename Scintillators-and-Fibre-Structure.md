@@ -41,6 +41,6 @@ which in the case of specific energy much greater than 1 is recasted as:
 
 <p align="center"> $\huge{\frac{dL}{dx}=\frac{S}{kB}}$
  
-
+In real life, however, the light-output as a function of the incident particle does not follow the same behaviour for different energy levels of the detected particle. 
 
  
