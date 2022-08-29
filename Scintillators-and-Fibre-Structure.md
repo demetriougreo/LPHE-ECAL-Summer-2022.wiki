@@ -43,4 +43,6 @@ which in the case of specific energy much greater than 1 is recasted as:
  
 In real life, however, the light-output as a function of the incident particle does not follow the same behaviour for different energy levels of the detected particle. An experiment that can be easily carried out, is to determine the attenuation factor of the fibre path. In other words, to translate the actual value of the deposited energy based on the total charge accredited by the SiPM. The formula enclosing all relevant information is:
 
-<p align="center"> $I=I_0e^{-\mu x}$ with $\mu$ the attenuation parameter defined uniquely for each fibre type.
+<p align="center"> $I=I_0e^{-\mu x}$ 
+
+with $\mu$ the attenuation parameter defined uniquely for each fibre type.
