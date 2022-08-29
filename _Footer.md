@@ -1,0 +1,1 @@
+In the https://github.com/demetriougreo/LPHE-ECAL-Summer-2022/blob/main/SolidAngles you can find an algorithm, that enables the researcher to evaluate numerically the solid angles of each object, using the finite elements method
