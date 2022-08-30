@@ -53,3 +53,10 @@ In fact, this method enables, to move along a geodesic of a sphere of radius r a
 ![](https://github.com/demetriougreo/LPHE-ECAL-Summer-2022/blob/main/SolidAngles.png)
 
 Still, this graph, presents a pre-taste of the expected graph. Possible parameters like, absorption coefficients, several other obstacles, and detector effects, are neglected. The obtained histogram, regarding the angle of incidence verifies the predictions, yet it stills shares similar characteristics with the previous theoretical approximation.
+
+Mathematically, at first level, we can consider the topological space of a sphere around the centre of the rectangular detector. The polar angle is an invariant variable of the problem. We are interested only in the azimuthal angle. The source moves along the arc of the sphere, by varying its azimuthal angle. This consequently, would have an impact on the integral, representing the solid angle. To avoid any confussion we can decompose , and project the surface of the detector along the surface parallel and perpendicular to the line connecting the source and the center of the rectangular frame. The corresponding solid angle would simply
+
+<p align="center"> $\Omega= \Huge{\frac{1}{4\pi}arctan(\frac{ab}{d\sqrt{a^2+b^2+d^2}})}$
+ 
+A slightly modified version of the previous calculations, only changing the dimensions of the new rectangular frame bearing in mind that we took the perpendicular projection into account. The favouritism of the system towards the perpendicular direction is apparent, both experimentally and analytically: 
+
